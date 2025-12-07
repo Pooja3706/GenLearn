@@ -1,0 +1,17 @@
+{
+    "questions": [
+      {
+        "question": "What is 5 plus 3?",
+        "answer": "8"
+      },
+      {
+        "question": "What is 9 minus 4?",
+        "answer": "5"
+      },
+      {
+        "question": "What is 2 times 3?",
+        "answer": "6"
+      }
+    ]
+  }
+  
